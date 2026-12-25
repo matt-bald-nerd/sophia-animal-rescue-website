@@ -1,2 +1,2 @@
 # sophia-animal-rescue-website
-Twin Cities Animal Rescue website for CS1005
+Twin Cities Animal Rescue website for Sophia Learning CS1005 Intro to Web Development course
