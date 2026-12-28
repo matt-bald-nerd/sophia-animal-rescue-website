@@ -493,6 +493,9 @@ a:focus-visible,
     .newsletter-form legend,
     .interest-form legend {
         font-size: 1.65rem; /* 26.4px */
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
     }
 
     h3,
