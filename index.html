@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Twin Cities Animal Rescue - Home</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+
+    <body>
+
+        <!--
+            Home: index.html
+                Mission statement
+                Impact statistics, using text only
+                “How You Can Help” section
+        -->
+
+        <header class="site-header">
+            <img src="images/rescue-logo_c.png" class="logo" alt="Twin Cities Animal Rescue logo">
+            <h1>Welcome! Thank you for visiting.</h1>
+
+            <nav aria-label="Primary" class="nav-links">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li> 
+                    <li><a href="services.html">Services</a></li> 
+                    <li><a href="about.html">About</a></li> 
+                    <li><a href="contact.html">Contact</a></li> 
+                </ul> 
+            </nav> 
+        </header>
+
+        <main class="container" id="main-content">
+            <!-- Select which main image to display based on the width of the screen -->
+            <picture class="mainimage">
+                <source srcset="images/rescue-feature-large_c.png" media="(min-width: 1200px)"> 
+                <img src="images/rescue-feature-small_c.png" alt="Service dog with owner in wheelchair"> 
+            </picture>
+
+            <section class="info-card">
+                <h2>Mission Statement</h2>
+                <p>Our AI-generated mission statement is to rescue and rehome abandoned and neglected companion animals. Through compassionate veterinary care, dedicated foster networks, and community education, we strive to give every pet a second chance at a safe, loving, forever home.</p>
+            </section>
+
+            <article class="info-card">
+                <h2>2026 Statistics</h2>
+                <h3>Adoptions and Lifesaving Impact</h3>
+                <ul>
+                    <li><strong>Total Animals Rescued</strong>: 1,420 pets brought into care (810 cats, 565 dogs, and 45 small animals).</li>
+                    <li><strong>Live Release Rate</strong>: 97.4% placed into adoptive homes, transferred to partner sanctuaries, or reunited with owners.</li>
+                    <li><strong>Forever Homes Found</strong>: 1,340 successful adoptions, including 185 senior pets (ages 7+) and 92 bonded pairs.</li>
+                    <li><strong>Average Length of Stay</strong>: 18 days for dogs and 24 days for cats before adoption.</li>
+                </ul>
+                <h3>Community & Volunteer Support</h3>
+                <ul>
+                    <li><strong>Foster Network</strong>: 215 active foster families provided 34,800+ nights of in-home care.</li>                    
+                    <li><strong>Volunteer Hours</strong>: 19,500 hours logged across shelter care, transport, events, and administrative support—equivalent to roughly 9.4 full-time staff members.</li>
+                    <li><strong>Pet Food Pantry</strong>: 28,400 pounds of pet food and supplies distributed to local families experiencing temporary hardship, keeping 410 pets out of the shelter system.</li>
+                </ul>
+            </article>
+
+            <section class="info-card">
+                <h2>How You Can Help</h2>
+                <p>We always need volunteers and donations of animal food, bedding, cleaning suppplies, etc...</p>
+                <p class="callout-box"><a href="contact.html">Get in touch with us</a> to help the animals!</p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            Twin Cities Animal Rescue
+        </footer>
+
+    </body>
+
+</html>

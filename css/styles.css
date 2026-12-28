@@ -1,0 +1,367 @@
+/* ========================================================
+Colors chosen to supplement the organization logo
+  #25daab (Brand Mint)
+  #064e3b (Deep Pine)
+  #ffffff (Pure White)
+  #f8fafc (Soft Off-White)
+======================================================== */
+
+:root {
+    --brand-mint: #25daab;
+    --brand-mint-hover: #25daab;
+    --text-heading: #064e3b;
+    --text-dark-teal: #064e3b;
+    --text-body: #064e3b;
+    --text-muted: #064e3b;
+    --bg-surface: #ffffff;
+    --bg-card: #f8fafc;
+    --brand-mint-tint: #f8fafc;
+    --brand-mint-border: #f8fafc;
+    --border-subtle: #f8fafc;
+    --radius-card: 16px;
+    --radius-input: 10px;
+    --radius-pill: 999px;
+    --shadow-card: 0 4px 16px rgba(6, 78, 59, 0.08);
+}
+
+html {
+    background-color: var(--brand-mint);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+    color: var(--text-body);
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 32px;
+    color: var(--text-heading);
+}
+
+h2 {
+    font-size: 28px;
+    color: var(--text-heading);
+    text-align: center;
+}
+
+h3 {
+    font-size: 24px;
+    color: var(--text-heading);
+}
+
+a {
+    color: var(--text-heading);
+}
+
+.container,
+.site-header,
+.site-footer {
+    background-color: var(--bg-surface);
+    max-width: 1400px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+.container {
+    padding: 25px;
+}
+
+.site-header {
+    padding: 16px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.site-footer {
+    padding: 16px 10px;
+    text-align: center;
+    border-top: 1px solid rgba(6, 78, 59, 0.15);
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.logo {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.nav-links {
+    width: 100%;
+    padding: 12px 0;
+    border-top: 1px solid rgba(6, 78, 59, 0.15);
+    border-bottom: 1px solid rgba(6, 78, 59, 0.15);
+}
+
+.nav-links ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--text-heading);
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    background-color: var(--bg-card);
+    transform: translateY(-1px);
+}
+
+.nav-links a.active {
+    background-color: var(--brand-mint);
+    color: var(--text-dark-teal);
+    box-shadow: 0 2px 6px rgba(37, 218, 171, 0.35);
+}
+
+.mainimage {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.mainimage img {
+    max-width: 100%;
+    height: auto;
+}
+
+.pageimage {
+    max-width: 800px;
+    width: 100%;
+    margin: 24px auto;
+}
+
+.pageimage img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.centered {
+    text-align: center;
+}
+
+.centered img {
+    display: block;
+    max-width: 800px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.about-us-video {
+    display: block;
+    max-width: 720px;
+    width: 100%;
+    height: auto;
+    margin: 24px auto;
+    border-radius: 12px;
+}
+
+.card,
+.info-card,
+.hours-card,
+.interest-form {
+    max-width: 800px;
+    width: 100%;
+    margin: 32px auto;
+    padding: 28px 32px;
+    background-color: var(--bg-card);
+    border: 1px solid rgba(6, 78, 59, 0.15);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    box-sizing: border-box;
+}
+
+.card--wide {
+    max-width: 1000px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin: 32px 0;
+}
+
+.card-grid .card,
+.card-grid .info-card,
+.card-grid .hours-card {
+    max-width: none;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card h2,
+.card h3,
+.info-card h2,
+.hours-card h2,
+.interest-form legend {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-heading);
+    margin: 0 0 16px 0;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--brand-mint);
+}
+
+.callout-box,
+.location-address {
+    margin: 0 0 12px 0;
+    padding: 12px 16px;
+    background-color: var(--bg-surface);
+    border-left: 4px solid var(--brand-mint);
+    border-radius: 8px;
+    color: var(--text-dark-teal);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.location-note {
+    margin: 0;
+    color: var(--text-body);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.hours-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.hours-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8px;
+    border-bottom: 1px solid rgba(6, 78, 59, 0.12);
+    font-size: 1rem;
+    color: var(--text-body);
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
+}
+
+.hours-list li:last-child {
+    border-bottom: none;
+}
+
+.hours-list li:hover {
+    background-color: var(--bg-surface);
+}
+
+.hours-list strong {
+    color: var(--text-heading);
+    font-weight: 600;
+}
+
+.hours-list span {
+    font-variant-numeric: tabular-nums;
+    color: var(--text-body);
+    font-weight: 500;
+}
+
+.interest-form fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-heading);
+}
+
+.form-group .optional {
+    font-weight: 400;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.interest-form input,
+.interest-form select,
+.interest-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-body);
+    background-color: var(--bg-surface);
+    border: 1px solid rgba(6, 78, 59, 0.3);
+    border-radius: var(--radius-input);
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.interest-form input:focus,
+.interest-form select:focus,
+.interest-form textarea:focus {
+    outline: none;
+    border-color: var(--brand-mint);
+    box-shadow: 0 0 0 3px rgba(37, 218, 171, 0.25);
+}
+
+.btn,
+.submit-btn {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 13px 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text-dark-teal);
+    background-color: var(--brand-mint);
+    border: none;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover,
+.submit-btn:hover {
+    filter: brightness(0.95);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 218, 171, 0.35);
+}
+
+.btn:active,
+.submit-btn:active {
+    transform: translateY(0);
+}
