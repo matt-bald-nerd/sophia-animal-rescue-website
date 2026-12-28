@@ -201,6 +201,7 @@ a:focus-visible,
 .card,
 .info-card,
 .hours-card,
+.newsletter-form,
 .interest-form {
     max-width: 800px;
     width: 100%;
@@ -237,6 +238,7 @@ a:focus-visible,
 .card h2,
 .info-card h2,
 .hours-card h2,
+.newsletter-form legend,
 .interest-form legend {
     font-size: 1.4rem;
     font-weight: 700;
@@ -253,6 +255,81 @@ a:focus-visible,
     font-weight: 600;
     color: var(--text-dark);
     margin: 20px 0 8px;
+}
+
+.newsletter-card {
+    max-width: 800px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px 18px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.newsletter-card h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: left;
+    color: var(--text-dark);
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--brand-mint);
+}
+
+.newsletter-confirmation {
+    margin: 0;
+    color: var(--text-dark);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.unsubscribe-btn {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: inherit;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text-dark);
+    background-color: var(--brand-mint);
+    border: 1px solid transparent;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.unsubscribe-btn:hover {
+    filter: brightness(0.95);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 218, 171, 0.35);
+}
+
+.unsubscribe-btn:active {
+    transform: translateY(0);
+}
+
+.unsubscribe-btn:focus-visible {
+    outline: 3px solid var(--text-dark);
+    outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+    .newsletter-card {
+        margin: 32px auto;
+        padding: 28px 32px;
+    }
+
+    .newsletter-card h2 {
+        font-size: 1.65rem;
+    }
 }
 
 /* Callouts & location */
@@ -312,6 +389,7 @@ a:focus-visible,
 }
 
 /* Forms */
+.newsletter-form fieldset,
 .interest-form fieldset {
     border: none;
     margin: 0;
@@ -339,6 +417,9 @@ a:focus-visible,
     opacity: 0.8;
 }
 
+.newsletter-form input,
+.newsletter-form select,
+.newsletter-form textarea,
 .interest-form input,
 .interest-form select,
 .interest-form textarea {
@@ -354,6 +435,9 @@ a:focus-visible,
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.newsletter-form input:focus,
+.newsletter-form select:focus,
+.newsletter-form textarea:focus,
 .interest-form input:focus,
 .interest-form select:focus,
 .interest-form textarea:focus {
@@ -406,6 +490,7 @@ a:focus-visible,
     .card h2,
     .info-card h2,
     .hours-card h2,
+    .newsletter-form legend,
     .interest-form legend {
         font-size: 1.65rem; /* 26.4px */
     }
@@ -435,6 +520,7 @@ a:focus-visible,
     .card,
     .info-card,
     .hours-card,
+    .newsletter-form,
     .interest-form {
         margin: 32px auto;
         padding: 28px 32px;
