@@ -550,7 +550,8 @@ a:focus-visible,
    Added to accomodate javascript form validation
 ======================================================== */
 
-.interest-form .field-error {
+.interest-form .field-error,
+.newsletter-form .field-error {
     margin: 2px 0 0;
     padding: 8px 12px;
     font-size: 0.9rem;
@@ -562,7 +563,8 @@ a:focus-visible,
     border-radius: var(--radius-input);
 }
 
-.interest-form input[aria-invalid="true"] {
+.interest-form input[aria-invalid="true"],
+.newsletter-form input[aria-invalid="true"] {
     border-color: var(--text-dark);
     box-shadow: 0 0 0 3px rgba(37, 218, 171, 0.35);
 }

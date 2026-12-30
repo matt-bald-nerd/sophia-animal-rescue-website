@@ -216,6 +216,6 @@
       clearFieldError(input);
     });
 
-    showConfirmation("Thank you! Your interest has been submitted.");
+    showConfirmation("Thank you! We will contact you shortly.");
   });
 })();
