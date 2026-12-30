@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Twin Cities Animal Rescue - Home</title>
         <link rel="stylesheet" href="css/styles.css">
+        <script src="scripts/newsletter.js" defer></script>
     </head>
 
     <body>
@@ -63,6 +64,21 @@
                 <h2>How You Can Help</h2>
                 <p>We always need volunteers and donations of animal food, bedding, cleaning suppplies, etc...</p>
                 <p class="callout-box"><a href="contact.html">Get in touch with us</a> to help the animals!</p>
+            </section>
+
+            <section>
+                <form action="/submit-newsletter" method="post" class="newsletter-form">
+                <fieldset>
+                    <legend>Subscribe to our newsletter</legend>
+                    <p>Want to keep up to date on what's going on at Twin Cities? Subscribe to our e-mail newsletter, and we will keep you informed on events, opportunities, and our most adoptable animals!</p>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email_address" required placeholder="jane@example.com" title="Enter your email address">
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                </fieldset>
+                </form>
             </section>
         </main>
 

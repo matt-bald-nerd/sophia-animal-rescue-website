@@ -24,11 +24,13 @@
     try {
       if (subscribed) {
         localStorage.setItem(STORAGE_KEY, "true");
+        // Update backend CRM system via API call here
       } else {
         localStorage.removeItem(STORAGE_KEY);
+        // Update backend CRM system via API call here
       }
     } catch {
-      // Ignore storage errors in restricted or private browsing modes.
+      // Process storage errors.
     }
   }
 

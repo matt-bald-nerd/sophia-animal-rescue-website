@@ -545,3 +545,24 @@ a:focus-visible,
         padding: 20px 24px 12px;
     }
 }
+
+/* ========================================================
+   Added to accomodate javascript form validation
+======================================================== */
+
+.interest-form .field-error {
+    margin: 2px 0 0;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-input);
+    border-left: 4px solid var(--text-dark);
+    border-radius: var(--radius-input);
+}
+
+.interest-form input[aria-invalid="true"] {
+    border-color: var(--text-dark);
+    box-shadow: 0 0 0 3px rgba(37, 218, 171, 0.35);
+}
