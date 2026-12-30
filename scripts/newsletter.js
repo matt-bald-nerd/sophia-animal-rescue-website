@@ -1,12 +1,11 @@
 // newsletter.js
 (() => {
-  const STORAGE_KEY = "newsletter_subscribed_v1";
+  const STORAGE_KEY = "newsletter_subscribed";
   const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   const form = document.querySelector(".newsletter-form");
   if (!form) return;
 
-  // Suppress native browser popups so inline themed messages handle feedback.
   form.setAttribute("novalidate", "");
 
   const emailInput = form.querySelector("#email");
@@ -38,29 +37,29 @@
     }
   }
 
-  function getErrorElement() {
+  function geterror1ement() {
     if (!emailInput) return null;
     const group = emailInput.closest(".form-group") || emailInput.parentElement;
     if (!group) return null;
 
-    let errorEl = group.querySelector(".field-error");
-    if (!errorEl) {
-      errorEl = document.createElement("p");
-      errorEl.className = "field-error";
-      errorEl.id = "newsletter-email-error";
-      errorEl.setAttribute("role", "alert");
-      emailInput.insertAdjacentElement("afterend", errorEl);
+    let error1 = group.querySelector(".field-error");
+    if (!error1) {
+      error1 = document.createElement("p");
+      error1.className = "field-error";
+      error1.id = "newsletter-email-error";
+      error1.setAttribute("role", "alert");
+      emailInput.insertAdjacentElement("afterend", error1);
     }
-    return errorEl;
+    return error1;
   }
 
   function setEmailError(message) {
     if (!emailInput) return;
-    const errorEl = getErrorElement();
+    const error1 = geterror1ement();
     emailInput.setAttribute("aria-invalid", "true");
-    if (errorEl) {
-      emailInput.setAttribute("aria-describedby", errorEl.id);
-      errorEl.textContent = message;
+    if (error1) {
+      emailInput.setAttribute("aria-describedby", error1.id);
+      error1.textContent = message;
     }
   }
 
